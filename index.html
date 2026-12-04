@@ -17,8 +17,9 @@
 <!-- Marca que o JS está ativo antes da pintura (evita piscar); se o main.js falhar, tudo volta a aparecer em 3,5 s -->
 <script>document.documentElement.classList.add('js');setTimeout(function(){var r=document.documentElement;if(!r.classList.contains('ready'))r.classList.remove('js')},3500)</script>
 <link rel="icon" href="assets/img/favicon.svg" type="image/svg+xml">
-<link rel="stylesheet" href="assets/css/style.css">
-<script src="assets/js/main.js" defer></script>
+<!-- ?v= força o navegador a baixar a versão nova após cada atualização: aumente o número ao mudar o CSS/JS -->
+<link rel="stylesheet" href="assets/css/style.css?v=5">
+<script src="assets/js/main.js?v=5" defer></script>
 </head>
 <body>
 
@@ -65,7 +66,7 @@
   <div class="wrap hero-g">
     <div class="ph-wrap">
       <div class="ph"><img src="assets/img/alexandre.jpg" width="760" height="1022" alt="Foto de Alexandre de Souza Moreira" fetchpriority="high" decoding="async"></div>
-      <div class="chip c1" style="--d:1.7s"><span class="ci"><svg class="i"><use href="#i-bag"/></svg></span><span><b>10 meses</b><small>de experiência em Laravel</small></span></div>
+      <div class="chip c1" style="--d:1.7s"><span class="ci"><svg class="i"><use href="#i-bag"/></svg></span><span><b>1 ano e 3 meses</b><small>de experiência em Laravel</small></span></div>
       <div class="chip c2" style="--d:1.95s"><span class="dot"></span><span><b>Disponível</b><small>CLT ou freelance</small></span></div>
     </div>
     <div>
@@ -96,7 +97,7 @@
     <div class="about">
       <div data-rv>
         <h3 class="h3">Informações pessoais</h3>
-        <p class="bio">Desenvolvedor Full Stack com foco em back-end e 10 meses de experiência profissional em sistemas web PHP/Laravel. Desenvolvo APIs RESTful com Laravel e Node.js e interfaces em React, HTML5 e CSS3, seguindo MVC e boas práticas. Graduando em Análise e Desenvolvimento de Sistemas e criador do Cão-Panheiro.</p>
+        <p class="bio">Desenvolvedor Full Stack com foco em back-end e 1 ano e 3 meses de experiência profissional em sistemas web PHP/Laravel. Desenvolvo APIs RESTful com Laravel e Node.js e interfaces em React, HTML5 e CSS3, seguindo MVC e boas práticas. Graduando em Análise e Desenvolvimento de Sistemas e criador do Cão-Panheiro.</p>
         <ul class="info">
           <li><span>Nome</span>Alexandre de Souza Moreira</li>
           <li><span>Cidade</span>Vitória – ES, Brasil</li>
@@ -113,7 +114,7 @@
         </div>
       </div>
       <div class="stats" data-stagger>
-        <div class="st" data-rv><b><span data-count="10">10</span></b><p>Meses de experiência profissional</p></div>
+        <div class="st" data-rv><b><span data-count="15">15</span></b><p>Meses de experiência profissional</p></div>
         <div class="st" data-rv><b><span data-count="440">440</span><small>h</small></b><p>Em cursos técnicos certificados</p></div>
         <div class="st" data-rv><b><span data-count="7">7</span></b><p>Projetos publicados no GitHub</p></div>
         <div class="st" data-rv><b><span data-count="6">6</span></b><p>Certificados IFES e IFMG</p></div>
@@ -148,7 +149,7 @@
         <ol class="tl">
           <li data-rv>
             <span class="ic"><svg><use href="#i-bag"/></svg></span>
-            <span class="date">ago/2024 – mai/2025</span>
+            <span class="date">2024 – 2025 · 1 ano e 3 meses</span>
             <h4>Engenheiro de Software (Estágio) <span>— Digital2B · remoto</span></h4>
             <p>Manutenção e evolução de sistemas web em produção com PHP e Laravel, numa equipe 100% remota do Rio de Janeiro.</p>
             <ul>
@@ -309,7 +310,8 @@
         </div>
       </div>
       <form class="cform" id="cform" data-rv novalidate>
-        <input class="hp" type="text" name="_honey" tabindex="-1" autocomplete="off" aria-hidden="true">
+        <!-- Campo anti-spam (honeypot): invisível para pessoas, robôs preenchem e a mensagem é descartada -->
+        <input class="hp" type="text" name="_honey" tabindex="-1" autocomplete="off" aria-hidden="true" style="display:none">
         <label><span class="sr">Seu nome</span><input id="f-nome" name="nome" type="text" placeholder="Seu nome" autocomplete="name" required></label>
         <label><span class="sr">Seu e-mail</span><input id="f-email" name="email" type="email" placeholder="Seu e-mail" autocomplete="email" required></label>
         <label><span class="sr">Assunto</span><input id="f-assunto" name="assunto" type="text" placeholder="Assunto"></label>

@@ -45,6 +45,14 @@ const CONFIG = { phone: '', cv: '' };
 - `phone`: WhatsApp com DDD, só números (ex.: `'27999998888'`). Vazio = não aparece no site.
 - `cv`: caminho do PDF do currículo (ex.: `'assets/curriculo.pdf'`). Vazio = botão escondido.
 
+## Formulário de contato
+
+As mensagens são enviadas pelo [FormSubmit](https://formsubmit.co), grátis e sem back-end, direto para o e-mail definido em `EMAIL` no `main.js`.
+
+1. Na primeira mensagem, o FormSubmit manda um e-mail de ativação. Clique em **Activate Form**.
+2. Depois disso, as próximas mensagens chegam na sua caixa de entrada, com o e-mail do visitante como "responder para".
+3. Opcional: o FormSubmit também envia um código aleatório. Troque o e-mail no fim de `FORM_ENDPOINT` por esse código para esconder seu endereço de robôs.
+
 ## Tecnologias
 
 HTML5 · CSS3 (Grid, Flexbox, variáveis CSS, animações) · JavaScript ES6+ (IntersectionObserver, Web Animations API) · Google Fonts (Poppins e Open Sans)

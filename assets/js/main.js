@@ -12,6 +12,11 @@
 const CONFIG = { phone: '', cv: '' };
 const EMAIL = 'alexandresouzamoreiradev@gmail.com';
 
+/* Envio do formulário pelo FormSubmit (https://formsubmit.co), grátis e sem back-end.
+   1ª mensagem: o FormSubmit manda um e-mail de ativação para o EMAIL acima. Clique em "Activate Form".
+   Depois disso ele envia um código aleatório: troque o EMAIL no fim desta URL pelo código para esconder seu e-mail de robôs. */
+const FORM_ENDPOINT = 'https://formsubmit.co/ajax/' + EMAIL;
+
 const R = document.documentElement;
 const motion = matchMedia('(prefers-reduced-motion: no-preference)').matches;
 const fine = matchMedia('(hover: hover) and (pointer: fine)').matches;
@@ -186,16 +191,51 @@ $$('[data-copy]').forEach(b => b.addEventListener('click', async () => {
   }
 }));
 
-/* formulário: monta o e-mail no app do visitante */
-const form = $('#cform'), fstat = $('#fstat');
-form.addEventListener('submit', e => {
+/* formulário: envia a mensagem direto para o e-mail (FormSubmit) */
+const form = $('#cform'), fstat = $('#fstat'), sendBtn = $('#f-send'), sendLbl = $('#f-send .lbl');
+const status = (txt, kind = '') => { fstat.textContent = txt; fstat.className = 'fstat' + (kind ? ' ' + kind : ''); };
+const mailOk = v => /^[^\s@]+@[^\s@]+\.[^\s@]{2,}$/.test(v);
+let sending = false;
+form.addEventListener('submit', async e => {
   e.preventDefault();
-  const nome = $('#f-nome').value.trim(), mail = $('#f-email').value.trim(), assunto = $('#f-assunto').value.trim(), msg = $('#f-msg').value.trim();
-  if (!nome || !mail || !msg) { fstat.textContent = 'Preencha nome, e-mail e mensagem.'; (!nome ? $('#f-nome') : !mail ? $('#f-email') : $('#f-msg')).focus(); return; }
-  const body = msg + '\n\n— ' + nome + ' (' + mail + ')';
-  location.href = 'mailto:' + EMAIL + '?subject=' + encodeURIComponent(assunto || 'Contato pelo portfólio') + '&body=' + encodeURIComponent(body);
-  fstat.textContent = 'Abrindo seu app de e-mail com a mensagem pronta. Se nada abrir, escreva para ' + EMAIL + '.';
+  if (sending) return;
+  const f = id => $('#' + id);
+  const nome = f('f-nome').value.trim(), mail = f('f-email').value.trim(), assunto = f('f-assunto').value.trim(), msg = f('f-msg').value.trim();
+  if (!nome) { status('Escreva seu nome.', 'err'); return f('f-nome').focus(); }
+  if (!mailOk(mail)) { status('Confira seu e-mail: ele precisa estar completo, como nome@empresa.com.', 'err'); return f('f-email').focus(); }
+  if (msg.length < 5) { status('Escreva sua mensagem.', 'err'); return f('f-msg').focus(); }
+  if (form.querySelector('.hp').value) { form.reset(); return status('Mensagem enviada!', 'ok'); } /* robô de spam */
+
+  sending = true; sendBtn.disabled = true; sendLbl.textContent = 'Enviando...'; status('Enviando sua mensagem...');
+  try {
+    const res = await fetch(FORM_ENDPOINT, {
+      method: 'POST',
+      headers: { 'Content-Type': 'application/json', Accept: 'application/json' },
+      body: JSON.stringify({
+        Nome: nome, 'E-mail': mail, Assunto: assunto || '(sem assunto)', Mensagem: msg,
+        _subject: 'Portfólio: ' + (assunto || 'nova mensagem de ' + nome),
+        _replyto: mail, _template: 'table', _captcha: 'false'
+      })
+    });
+    const data = await res.json().catch(() => ({}));
+    if (res.ok && String(data.success) === 'true') {
+      form.reset();
+      status('Mensagem enviada! Obrigado, ' + nome.split(' ')[0] + '. Respondo em breve no seu e-mail.', 'ok');
+      say('Mensagem enviada');
+    } else if (/activat/i.test(data.message || '')) {
+      status('O formulário está aguardando ativação. Enquanto isso, escreva para ' + EMAIL + '.', 'err');
+    } else {
+      throw new Error(data.message || 'HTTP ' + res.status);
+    }
+  } catch (err) {
+    status('Não consegui enviar agora. Tente de novo ou escreva para ' + EMAIL + '.', 'err');
+  } finally {
+    sending = false; sendBtn.disabled = false; sendLbl.textContent = 'Enviar mensagem';
+  }
 });
+
+/* ícone de e-mail: rola até o formulário e já coloca o cursor no nome */
+$$('[data-focus]').forEach(a => a.addEventListener('click', () => setTimeout(() => $('#f-nome').focus({ preventScroll: true }), 700)));
 
 /* telefone e currículo opcionais */
 if (CONFIG.phone) {

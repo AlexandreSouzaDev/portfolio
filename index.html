@@ -78,7 +78,7 @@
       <div class="socials hi" style="--d:1.5s">
         <a href="https://github.com/AlexandreSouzaDev" target="_blank" rel="noopener" aria-label="GitHub"><svg class="i"><use href="#i-gh"/></svg></a>
         <a href="https://www.linkedin.com/in/alexandresouzadev07" target="_blank" rel="noopener" aria-label="LinkedIn"><svg class="i"><use href="#i-in"/></svg></a>
-        <a href="mailto:alexandresouzamoreiradev@gmail.com" aria-label="E-mail"><svg class="i"><use href="#i-mail"/></svg></a>
+        <a href="#contato" data-focus aria-label="Enviar mensagem"><svg class="i"><use href="#i-mail"/></svg></a>
       </div>
     </div>
   </div>
@@ -299,7 +299,7 @@
         <h3 class="h3">Bora conversar?</h3>
         <p>Aberto a vagas CLT, freelas e conversas sobre projetos. Me chame pelo e-mail ou LinkedIn que eu respondo rápido.</p>
         <div class="ci-row"><span class="ic"><svg class="i"><use href="#i-pin"/></svg></span><span><span>Localização</span><b>Vitória – ES · Grande Vitória</b></span></div>
-        <a class="ci-row" href="mailto:alexandresouzamoreiradev@gmail.com"><span class="ic"><svg class="i"><use href="#i-mail"/></svg></span><span><span>E-mail</span><b>alexandresouzamoreiradev@gmail.com</b></span></a>
+        <button type="button" class="ci-row" data-copy="alexandresouzamoreiradev@gmail.com" data-msg="E-mail copiado" title="Clique para copiar"><span class="ic"><svg class="i"><use href="#i-mail"/></svg></span><span><span>E-mail · clique para copiar</span><b>alexandresouzamoreiradev@gmail.com</b></span></button>
         <a class="ci-row" href="https://www.linkedin.com/in/alexandresouzadev07" target="_blank" rel="noopener"><span class="ic"><svg class="i"><use href="#i-in"/></svg></span><span><span>LinkedIn</span><b>in/alexandresouzadev07</b></span></a>
         <a class="ci-row" id="ct-phone" href="#" target="_blank" rel="noopener" hidden><span class="ic"><svg class="i"><use href="#i-phone"/></svg></span><span><span>WhatsApp</span><b></b></span></a>
         <div class="socials">
@@ -309,13 +309,14 @@
         </div>
       </div>
       <form class="cform" id="cform" data-rv novalidate>
+        <input class="hp" type="text" name="_honey" tabindex="-1" autocomplete="off" aria-hidden="true">
         <label><span class="sr">Seu nome</span><input id="f-nome" name="nome" type="text" placeholder="Seu nome" autocomplete="name" required></label>
         <label><span class="sr">Seu e-mail</span><input id="f-email" name="email" type="email" placeholder="Seu e-mail" autocomplete="email" required></label>
         <label><span class="sr">Assunto</span><input id="f-assunto" name="assunto" type="text" placeholder="Assunto"></label>
         <label class="full"><span class="sr">Mensagem</span><textarea id="f-msg" name="msg" placeholder="Sua mensagem" required></textarea></label>
         <div class="send">
-          <button class="btn ar-btn mag" type="submit">Enviar mensagem<span class="ar"><svg><use href="#i-send"/></svg></span></button>
-          <p class="fstat" id="fstat" role="status" aria-live="polite">Abre seu app de e-mail com a mensagem pronta.</p>
+          <button class="btn ar-btn mag" id="f-send" type="submit"><span class="lbl">Enviar mensagem</span><span class="ar"><svg><use href="#i-send"/></svg></span></button>
+          <p class="fstat" id="fstat" role="status" aria-live="polite">A mensagem chega direto no meu e-mail.</p>
         </div>
       </form>
     </div>

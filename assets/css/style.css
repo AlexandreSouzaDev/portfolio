@@ -1963,7 +1963,8 @@ h1,h2,h3,h4 {
   transition: background .3s,color .3s;
 }
 
-a.ci-row:hover .ic {
+a.ci-row:hover .ic,
+button.ci-row:hover .ic {
   background: var(--y);
   color: #111;
 }
@@ -2129,4 +2130,42 @@ a.ci-row:hover .ic {
 .feat .tag .i {
   width: 14px;
   height: 14px;
+}
+
+/* Contato: linha de e-mail como botão, campo anti-spam e estados do envio */
+button.ci-row {
+  width: 100%;
+  padding: 0;
+  border: 0;
+  background: none;
+  color: inherit;
+  font: inherit;
+  text-align: left;
+  cursor: pointer;
+}
+
+.cform .hp {
+  position: absolute;
+  left: -9999px;
+  width: 1px;
+  height: 1px;
+  opacity: 0;
+}
+
+.cform {
+  position: relative;
+}
+
+.fstat.ok {
+  color: #3ddc84;
+  font-weight: 600;
+}
+
+.fstat.err {
+  color: #ff8a7a;
+}
+
+.btn[disabled] {
+  opacity: .6;
+  cursor: wait;
 }

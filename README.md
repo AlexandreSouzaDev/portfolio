@@ -1,0 +1,56 @@
+# Portfólio — Alexandre de Souza Moreira
+
+Portfólio pessoal de **Alexandre de Souza Moreira**, desenvolvedor Full Stack em Vitória – ES.
+
+🔗 **Site:** https://alexandresouzadev.github.io/portfolio/
+
+## Sobre o projeto
+
+Site de página única feito com **HTML5, CSS3 e JavaScript puro**, sem frameworks nem etapa de build, publicado no **GitHub Pages**.
+
+- Hero com foto, texto digitando e animações de entrada
+- Navegação fixa com ícones (lateral no desktop, barra inferior no celular)
+- Seções: sobre, linguagens do GitHub, stack, experiência e formação, projetos com filtro, certificados e contato
+- Animações ao rolar a página, contadores, anéis de progresso e faixa de tecnologias que acelera com a rolagem
+- Layout responsivo e respeito à preferência de "reduzir movimento" do sistema
+
+## Estrutura
+
+```
+portfolio/
+├── index.html              # marcação das seções e ícones (sprite SVG)
+├── assets/
+│   ├── css/
+│   │   └── style.css       # estilos organizados por seção (índice no topo do arquivo)
+│   ├── js/
+│   │   └── main.js         # interações e animações
+│   └── img/
+│       ├── alexandre.jpg   # foto do hero (também usada na prévia de links)
+│       └── favicon.svg     # ícone da aba
+└── README.md
+```
+
+## Rodando localmente
+
+Abra o `index.html` no navegador, ou use a extensão **Live Server** do VS Code para recarregar automaticamente a cada alteração.
+
+## Configuração
+
+No início do `assets/js/main.js` há um bloco `CONFIG`:
+
+```js
+const CONFIG = { phone: '', cv: '' };
+```
+
+- `phone`: WhatsApp com DDD, só números (ex.: `'27999998888'`). Vazio = não aparece no site.
+- `cv`: caminho do PDF do currículo (ex.: `'assets/curriculo.pdf'`). Vazio = botão escondido.
+
+## Tecnologias
+
+HTML5 · CSS3 (Grid, Flexbox, variáveis CSS, animações) · JavaScript ES6+ (IntersectionObserver, Web Animations API) · Google Fonts (Poppins e Open Sans)
+
+## Contato
+
+- E-mail: alexandresouzamoreiradev@gmail.com
+- LinkedIn: https://www.linkedin.com/in/alexandresouzadev07
+- GitHub: https://github.com/AlexandreSouzaDev

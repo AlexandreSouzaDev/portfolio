@@ -40,7 +40,7 @@ window.I18N = {
 
     'path.ghost': 'Journey', 'path.title': 'Experience <span>& education</span>',
     'path.exp': 'Experience', 'path.edu': 'Education',
-    'job.date': 'Aug 2023 – Oct 2024 · 1 year 3 months',
+    'job.date': 'Aug 2024 – Oct 2025 · 1 year 3 months',
     'job.h4': 'Software Engineering Intern <span>— Digital2B · remote</span>',
     'job.p': 'Maintained and evolved production web systems with PHP and Laravel in a fully remote team based in Rio de Janeiro.',
     'job.1': 'Corrective and evolutionary maintenance of PHP/Laravel systems following the MVC architecture.',

@@ -13,6 +13,7 @@ Site de página única feito com **HTML5, CSS3 e JavaScript puro**, sem framewor
 - Seções: sobre, linguagens do GitHub, stack, experiência e formação, projetos com filtro, certificados e contato
 - Animações ao rolar a página, contadores, anéis de progresso e faixa de tecnologias que acelera com a rolagem
 - Layout responsivo e respeito à preferência de "reduzir movimento" do sistema
+- Versão em português e inglês (botão PT | EN, lembra a escolha; link direto em inglês: `?lang=en`)
 
 ## Estrutura
 
@@ -23,7 +24,8 @@ portfolio/
 │   ├── css/
 │   │   └── style.css       # estilos organizados por seção (índice no topo do arquivo)
 │   ├── js/
-│   │   └── main.js         # interações e animações
+│   │   ├── i18n.js         # traduções para o inglês (PT é o próprio HTML)
+│   │   └── main.js         # interações, animações e troca de idioma
 │   └── img/
 │       ├── alexandre.jpg   # foto do hero (também usada na prévia de links)
 │       └── favicon.svg     # ícone da aba
@@ -44,6 +46,10 @@ const CONFIG = { phone: '', cv: '' };
 
 - `phone`: WhatsApp com DDD, só números (ex.: `'27999998888'`). Vazio = não aparece no site.
 - `cv`: caminho do PDF do currículo (ex.: `'assets/curriculo.pdf'`). Vazio = botão escondido.
+
+## Idiomas
+
+O texto em português fica no próprio `index.html`. Elementos com `data-i18n="chave"` recebem a tradução de `assets/js/i18n.js`. Para alterar um texto, mude nos dois lugares.
 
 ## Formulário de contato
 

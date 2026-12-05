@@ -24,23 +24,63 @@ const $ = (s, c = document) => c.querySelector(s);
 const $$ = (s, c = document) => [...c.querySelectorAll(s)];
 let vel = 0;
 
+/* idioma: o português é o HTML; o inglês vem do assets/js/i18n.js */
+const I18N = window.I18N || { html: {}, text: {}, typed: [] };
+let lang = 'pt';
+const t = s => (lang === 'en' && I18N.text[s]) || s;
+const tf = (s, vars) => Object.keys(vars).reduce((acc, k) => acc.replace('{' + k + '}', vars[k]), t(s));
+const ptHTML = new Map(), ptText = new Map(), ptAttr = new Map();
+$$('[data-i18n]').forEach(el => ptHTML.set(el, el.innerHTML));
+$$('[data-i18n-t]').forEach(el => ptText.set(el, el.textContent));
+$$('[data-i18n-attr]').forEach(el => ptAttr.set(el, el.dataset.i18nAttr.split(',').map(a => [a, el.getAttribute(a)])));
+
 /* texto digitando no hero */
 const typed = $('.typed'), tw = $('.tw');
+const PT_WORDS = typed ? JSON.parse(typed.dataset.words) : [];
+const words = () => (lang === 'en' && I18N.typed.length ? I18N.typed : PT_WORDS);
+let tyW = 0, tyC = 0, tyDel = true;
+function resetTyped() { if (!tw) return; tyW = 0; tyDel = true; tw.textContent = words()[0]; tyC = words()[0].length; }
 if (typed && tw && motion) {
-  const words = JSON.parse(typed.dataset.words);
-  let w = 0, c = words[0].length, del = true;
+  tyC = words()[0].length;
   const tick = () => {
-    if (del) {
-      c--; tw.textContent = words[w].slice(0, c);
-      if (c <= 0) { del = false; w = (w + 1) % words.length; return setTimeout(tick, 380); }
+    const list = words(), word = list[tyW % list.length];
+    if (tyDel) {
+      tyC = Math.min(tyC, word.length) - 1; tw.textContent = word.slice(0, Math.max(tyC, 0));
+      if (tyC <= 0) { tyDel = false; tyW = (tyW + 1) % list.length; return setTimeout(tick, 380); }
       return setTimeout(tick, 40);
     }
-    c++; tw.textContent = words[w].slice(0, c);
-    if (c >= words[w].length) { del = true; return setTimeout(tick, 2200); }
+    tyC++; tw.textContent = word.slice(0, tyC);
+    if (tyC >= word.length) { tyDel = true; return setTimeout(tick, 2200); }
     setTimeout(tick, 85);
   };
   setTimeout(tick, 5200);
 }
+
+function applyLang(l, save) {
+  lang = l === 'en' ? 'en' : 'pt';
+  R.lang = lang === 'en' ? 'en' : 'pt-BR';
+  ptHTML.forEach((pt, el) => { const en = I18N.html[el.dataset.i18n]; el.innerHTML = lang === 'en' && en ? en : pt; });
+  ptText.forEach((pt, el) => { el.textContent = t(pt); });
+  ptAttr.forEach((pairs, el) => pairs.forEach(([a, v]) => { if (v != null) el.setAttribute(a, t(v)); }));
+  $$('.lang button').forEach(b => { const on = b.dataset.lang === lang; b.classList.toggle('on', on); b.setAttribute('aria-pressed', on); });
+  resetTyped();
+  if (save) { try { localStorage.setItem('lang', lang); } catch (e) {} }
+}
+(() => {
+  const q = new URLSearchParams(location.search).get('lang');
+  let saved = null; try { saved = localStorage.getItem('lang'); } catch (e) {}
+  const nav = (navigator.language || 'pt').toLowerCase();
+  applyLang(q === 'en' || q === 'pt' ? q : saved || (nav.startsWith('pt') ? 'pt' : 'en'), false);
+})();
+$$('.lang button').forEach(b => b.addEventListener('click', () => {
+  if (b.dataset.lang === lang) return;
+  const main = $('main');
+  if (!motion || !main.animate) return applyLang(b.dataset.lang, true);
+  main.animate([{ opacity: 1 }, { opacity: 0 }], { duration: 180, easing: 'ease-in' }).onfinish = () => {
+    applyLang(b.dataset.lang, true);
+    main.animate([{ opacity: 0, transform: 'translateY(10px)' }, { opacity: 1, transform: 'none' }], { duration: 420, easing: 'cubic-bezier(.22,1,.36,1)' });
+  };
+}));
 
 /* revelar ao rolar + contadores */
 $$('[data-stagger]').forEach(g => [...g.children].forEach((el, i) => el.style.setProperty('--i', i % 4)));
@@ -179,7 +219,7 @@ fbtn.forEach(b => b.addEventListener('click', () => {
 const toast = $('.toast'); let tt = 0;
 const say = m => { toast.textContent = m; toast.classList.add('show'); clearTimeout(tt); tt = setTimeout(() => toast.classList.remove('show'), 2400); };
 $$('[data-copy]').forEach(b => b.addEventListener('click', async () => {
-  const v = b.dataset.copy, msg = b.dataset.msg || 'Copiado';
+  const v = b.dataset.copy, msg = t(b.dataset.msg || 'Copiado');
   try { await navigator.clipboard.writeText(v); say(msg); }
   catch (err) {
     const ta = document.createElement('textarea');
@@ -187,7 +227,7 @@ $$('[data-copy]').forEach(b => b.addEventListener('click', async () => {
     document.body.appendChild(ta); ta.select();
     let ok = false; try { ok = document.execCommand('copy'); } catch (_) {}
     ta.remove();
-    say(ok ? msg : 'Não foi possível copiar: ' + v);
+    say(ok ? msg : t('Não foi possível copiar: ') + v);
   }
 }));
 
@@ -201,12 +241,12 @@ form.addEventListener('submit', async e => {
   if (sending) return;
   const f = id => $('#' + id);
   const nome = f('f-nome').value.trim(), mail = f('f-email').value.trim(), assunto = f('f-assunto').value.trim(), msg = f('f-msg').value.trim();
-  if (!nome) { status('Escreva seu nome.', 'err'); return f('f-nome').focus(); }
-  if (!mailOk(mail)) { status('Confira seu e-mail: ele precisa estar completo, como nome@empresa.com.', 'err'); return f('f-email').focus(); }
-  if (msg.length < 5) { status('Escreva sua mensagem.', 'err'); return f('f-msg').focus(); }
-  if (form.querySelector('.hp').value) { form.reset(); return status('Mensagem enviada!', 'ok'); } /* robô de spam */
+  if (!nome) { status(t('Escreva seu nome.'), 'err'); return f('f-nome').focus(); }
+  if (!mailOk(mail)) { status(t('Confira seu e-mail: ele precisa estar completo, como nome@empresa.com.'), 'err'); return f('f-email').focus(); }
+  if (msg.length < 5) { status(t('Escreva sua mensagem.'), 'err'); return f('f-msg').focus(); }
+  if (form.querySelector('.hp').value) { form.reset(); return status(t('Mensagem enviada!'), 'ok'); } /* robô de spam */
 
-  sending = true; sendBtn.disabled = true; sendLbl.textContent = 'Enviando...'; status('Enviando sua mensagem...');
+  sending = true; sendBtn.disabled = true; sendLbl.textContent = t('Enviando...'); status(t('Enviando sua mensagem...'));
   try {
     const res = await fetch(FORM_ENDPOINT, {
       method: 'POST',
@@ -220,17 +260,17 @@ form.addEventListener('submit', async e => {
     const data = await res.json().catch(() => ({}));
     if (res.ok && String(data.success) === 'true') {
       form.reset();
-      status('Mensagem enviada! Obrigado, ' + nome.split(' ')[0] + '. Respondo em breve no seu e-mail.', 'ok');
-      say('Mensagem enviada');
+      status(tf('Mensagem enviada! Obrigado, {n}. Respondo em breve no seu e-mail.', { n: nome.split(' ')[0] }), 'ok');
+      say(t('Mensagem enviada'));
     } else if (/activat/i.test(data.message || '')) {
-      status('O formulário está aguardando ativação. Enquanto isso, escreva para ' + EMAIL + '.', 'err');
+      status(tf('O formulário está aguardando ativação. Enquanto isso, escreva para {e}.', { e: EMAIL }), 'err');
     } else {
       throw new Error(data.message || 'HTTP ' + res.status);
     }
   } catch (err) {
-    status('Não consegui enviar agora. Tente de novo ou escreva para ' + EMAIL + '.', 'err');
+    status(tf('Não consegui enviar agora. Tente de novo ou escreva para {e}.', { e: EMAIL }), 'err');
   } finally {
-    sending = false; sendBtn.disabled = false; sendLbl.textContent = 'Enviar mensagem';
+    sending = false; sendBtn.disabled = false; sendLbl.textContent = t('Enviar mensagem');
   }
 });
 

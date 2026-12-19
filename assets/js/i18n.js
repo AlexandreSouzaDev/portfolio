@@ -73,6 +73,8 @@ window.I18N = {
     'p3.code': 'View code', 'p.code': 'View code',
     'p7.h': 'Til — <span style="white-space:nowrap">Real-time</span> captions',
     'p7.p': 'Landing page for a fictional app that captions calls in real time. Scroll-driven animations with GSAP and Lenis, React 19 components with Bootstrap 5 through Sass, and a demo that transcribes the visitor’s voice with the Web Speech API.',
+    'p9.h': 'SainTCor — Interior design event',
+    'p9.p': 'Website for a fictional interior design event where the page is a room: visitors paint the wall and the whole site changes color, drag the armchair and turn on the light. Animations with GSAP (ScrollTrigger, Draggable and Flip), React 19 and Bootstrap 5 through Sass.',
     'p8.h': 'Devs Sonhadores — Digital agency',
     'p8.p': 'Responsive landing page for a fictional digital marketing agency, in plain HTML, CSS and JavaScript: results dashboard with an animated SVG chart, devices drawn in CSS, a keyboard-friendly mobile menu and form validation.',
     'p4.h': 'Laravel CRUD', 'p4.p': 'Complete CRUD system following MVC, with routes, controllers and Eloquent ORM.',

@@ -20,7 +20,7 @@
   "@type": "Person",
   "name": "Alexandre de Souza Moreira",
   "jobTitle": "Full Stack Developer (PHP / Laravel)",
-  "description": "Full Stack Developer focused on back-end, based in Vitória, ES, Brazil. 1 year and 3 months of professional experience as a Software Engineering intern at Digital2B (Aug 2024 – Oct 2025, remote), doing corrective and evolutionary maintenance of PHP/Laravel systems (MVC), MySQL queries, JavaScript front-end features and REST API integration with AJAX. Systems Analysis and Development student at Estácio (Mar 2025 – Jul 2027, in progress). 530 hours of certified courses at IFES and IFMG: 440 h of programming and 90 h of English. Projects: Book Manager (Laravel 13, React 19, Inertia, TypeScript, Tailwind CSS, PHPUnit, Google Books API), Til, a real-time captions landing page (React 19, Bootstrap 5, Sass, GSAP, Web Speech API), SainTCor, an interactive interior design event site (React 19, Bootstrap 5, Sass, GSAP), Fintech UI (React 19, TypeScript, Vite, Vitest, GitHub Actions CI), Carteira, a full stack customer manager (React 19, Node.js, Express 5, Sequelize, MySQL, Supertest), Devs Sonhadores, a digital agency landing page (HTML, CSS, JavaScript), a Rick and Morty memory game (vanilla JavaScript, Web Audio API, node:test) and Cão-Panheiro, a dog-matching web app (PHP, Laravel, React, MySQL) being prepared for public launch. Open to Full Stack, Back-end or Junior PHP roles; full-time (CLT) or freelance; remote, hybrid or on-site in Greater Vitória.",
+  "description": "Full Stack Developer focused on back-end, based in Vitória, ES, Brazil. 1 year and 3 months of professional experience as a Software Engineering intern at Digital2B (Aug 2024 – Oct 2025, remote), doing corrective and evolutionary maintenance of PHP/Laravel systems (MVC), MySQL queries, JavaScript front-end features and REST API integration with AJAX. Systems Analysis and Development student at Estácio (Mar 2025 – Jul 2027, in progress). 530 hours of certified courses at IFES and IFMG: 440 h of programming and 90 h of English. Projects: Book Manager (Laravel 13, React 19, Inertia, TypeScript, Tailwind CSS, PHPUnit, Google Books API), Til, a real-time captions landing page (React 19, Bootstrap 5, Sass, GSAP, Web Speech API), SainTCor, an interactive interior design event site (React 19, Bootstrap 5, Sass, GSAP), Fintech UI (React 19, TypeScript, Vite, Vitest, GitHub Actions CI), Carteira, a full stack customer manager (React 19, Node.js, Express 5, Sequelize, MySQL, Supertest), a customer dashboard built for a full stack technical challenge (React 19, Express 5, SQLite, Vitest, axe-core), Devs Sonhadores, a digital agency landing page (HTML, CSS, JavaScript), a Rick and Morty memory game (vanilla JavaScript, Web Audio API, node:test) and Cão-Panheiro, a dog-matching web app (PHP, Laravel, React, MySQL) being prepared for public launch. Open to Full Stack, Back-end or Junior PHP roles; full-time (CLT) or freelance; remote, hybrid or on-site in Greater Vitória.",
   "url": "https://alexandresouzadev.github.io/portfolio/",
   "image": "https://alexandresouzadev.github.io/portfolio/assets/img/alexandre.jpg",
   "email": "alexandresouzamoreiradev@gmail.com",
@@ -58,6 +58,7 @@
     "Inertia.js",
     "Responsive design",
     "MySQL",
+    "SQLite",
     "SQL",
     "Data modeling",
     "Docker",
@@ -158,9 +159,9 @@
 <script>document.documentElement.classList.add('js');setTimeout(function(){var r=document.documentElement;if(!r.classList.contains('ready'))r.classList.remove('js')},3500)</script>
 <link rel="icon" href="assets/img/favicon.svg" type="image/svg+xml">
 <!-- ?v= força o navegador a baixar a versão nova após cada atualização: aumente o número ao mudar o CSS/JS -->
-<link rel="stylesheet" href="assets/css/style.css?v=12">
-<script src="assets/js/i18n.js?v=12" defer></script>
-<script src="assets/js/main.js?v=12" defer></script>
+<link rel="stylesheet" href="assets/css/style.css?v=13">
+<script src="assets/js/i18n.js?v=13" defer></script>
+<script src="assets/js/main.js?v=13" defer></script>
 </head>
 <body>
 
@@ -268,7 +269,7 @@
     <div class="stack" data-stagger>
       <div class="sk" data-rv><h4>Back-end</h4><ul class="chips"><li>PHP</li><li>Laravel</li><li>Eloquent ORM</li><li>Node.js</li><li>Express</li><li>Sequelize</li><li>APIs REST</li><li>MVC</li><li>AJAX</li></ul></div>
       <div class="sk" data-rv><h4>Front-end</h4><ul class="chips"><li>JavaScript ES6+</li><li>TypeScript</li><li>React</li><li>Vite</li><li>HTML5</li><li>CSS3</li><li>Bootstrap 5</li><li>Tailwind CSS</li><li>Sass</li><li>GSAP</li><li>Inertia</li><li data-i18n="chip.resp">Responsivo</li><li data-i18n="chip.anim">Animações CSS</li></ul></div>
-      <div class="sk" data-rv><h4 data-i18n="stack.db">Banco de dados</h4><ul class="chips"><li>MySQL</li><li>SQL</li><li data-i18n="chip.model">Modelagem</li><li>CRUD</li></ul></div>
+      <div class="sk" data-rv><h4 data-i18n="stack.db">Banco de dados</h4><ul class="chips"><li>MySQL</li><li>SQLite</li><li>SQL</li><li data-i18n="chip.model">Modelagem</li><li>CRUD</li></ul></div>
       <div class="sk" data-rv><h4 data-i18n="stack.tools">Ferramentas</h4><ul class="chips"><li>Git</li><li>GitHub</li><li>GitHub Actions (CI)</li><li>Docker</li><li>AWS S3</li><li>Vitest</li><li>PHPUnit</li><li>GitHub Pages</li><li>Laragon</li><li data-i18n="chip.oracle">Gestão de tarefas (Oracle)</li></ul></div>
     </div>
   </div>
@@ -412,12 +413,13 @@
         <a class="alt-link" href="https://github.com/AlexandreSouzaDev/Site-Responsivo-DevsSonhadores" target="_blank" rel="noopener" data-i18n="p.code">Ver código</a>
         <span class="mark" aria-hidden="true">SVG</span>
       </article>
-      <article class="pc" data-rv data-tags="php">
-        <div class="pc-top"><span class="cat">PHP · Laravel</span><span class="arc"><svg class="i"><use href="#i-out"/></svg></span></div>
-        <h3><a href="https://github.com/AlexandreSouzaDev/crud-com-laravel" target="_blank" rel="noopener" data-i18n="p4.h">CRUD com Laravel</a></h3>
-        <p data-i18n="p4.p">Sistema CRUD completo no padrão MVC, com rotas, controllers e Eloquent ORM.</p>
-        <div class="tags"><span>PHP</span><span>Laravel</span><span>MySQL</span></div>
-        <span class="mark" aria-hidden="true">MVC</span>
+      <article class="pc" data-rv data-tags="js react node">
+        <div class="pc-top"><span class="cat">React · Node.js · SQLite</span><span class="arc"><svg class="i"><use href="#i-out"/></svg></span></div>
+        <h3><a href="https://alexandresouzadev.github.io/test-fullstack/" target="_blank" rel="noopener" data-i18n="p4.h">Painel de Clientes — Desafio full stack</a></h3>
+        <p data-i18n="p4.p">Desafio técnico full stack entregue por pull request: listagem, cadastro e edição de clientes, com alertas para dados inválidos e validação de CPF e telefone. API em Express 5 com SQLite, interface em React 19 com Vite e testes com Vitest, Testing Library, axe-core e Supertest, rodados no GitHub Actions antes de cada publicação.</p>
+        <div class="tags"><span>React 19</span><span>Node.js</span><span>Express 5</span><span>SQLite</span><span>Vitest</span><span>axe-core</span></div>
+        <a class="alt-link" href="https://github.com/AlexandreSouzaDev/test-fullstack" target="_blank" rel="noopener" data-i18n="p.code">Ver código</a>
+        <span class="mark" aria-hidden="true">SQL</span>
       </article>
       <article class="pc" data-rv data-tags="js">
         <div class="pc-top"><span class="cat">HTML · CSS · JavaScript</span><span class="arc"><svg class="i"><use href="#i-out"/></svg></span></div>

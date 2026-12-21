@@ -20,7 +20,7 @@
   "@type": "Person",
   "name": "Alexandre de Souza Moreira",
   "jobTitle": "Full Stack Developer (PHP / Laravel)",
-  "description": "Full Stack Developer focused on back-end, based in Vitória, ES, Brazil. 1 year and 3 months of professional experience as a Software Engineering intern at Digital2B (Aug 2024 – Oct 2025, remote), doing corrective and evolutionary maintenance of PHP/Laravel systems (MVC), MySQL queries, JavaScript front-end features and REST API integration with AJAX. Systems Analysis and Development student at Estácio (Mar 2025 – Jul 2027, in progress). 530 hours of certified courses at IFES and IFMG: 440 h of programming and 90 h of English. Projects: Book Manager (Laravel 13, React 19, Inertia, TypeScript, Tailwind CSS, PHPUnit, Google Books API), Til, a real-time captions landing page (React 19, Bootstrap 5, Sass, GSAP, Web Speech API), SainTCor, an interactive interior design event site (React 19, Bootstrap 5, Sass, GSAP), Fintech UI (React 19, TypeScript, Vite, Vitest, GitHub Actions CI), Full Stack Customer Manager (React, Node.js, Express, MySQL), Devs Sonhadores, a digital agency landing page (HTML, CSS, JavaScript) and Cão-Panheiro, a dog-matching web app (PHP, Laravel, React, MySQL) being prepared for public launch. Open to Full Stack, Back-end or Junior PHP roles; full-time (CLT) or freelance; remote, hybrid or on-site in Greater Vitória.",
+  "description": "Full Stack Developer focused on back-end, based in Vitória, ES, Brazil. 1 year and 3 months of professional experience as a Software Engineering intern at Digital2B (Aug 2024 – Oct 2025, remote), doing corrective and evolutionary maintenance of PHP/Laravel systems (MVC), MySQL queries, JavaScript front-end features and REST API integration with AJAX. Systems Analysis and Development student at Estácio (Mar 2025 – Jul 2027, in progress). 530 hours of certified courses at IFES and IFMG: 440 h of programming and 90 h of English. Projects: Book Manager (Laravel 13, React 19, Inertia, TypeScript, Tailwind CSS, PHPUnit, Google Books API), Til, a real-time captions landing page (React 19, Bootstrap 5, Sass, GSAP, Web Speech API), SainTCor, an interactive interior design event site (React 19, Bootstrap 5, Sass, GSAP), Fintech UI (React 19, TypeScript, Vite, Vitest, GitHub Actions CI), Carteira, a full stack customer manager (React 19, Node.js, Express 5, Sequelize, MySQL, Supertest), Devs Sonhadores, a digital agency landing page (HTML, CSS, JavaScript) and Cão-Panheiro, a dog-matching web app (PHP, Laravel, React, MySQL) being prepared for public launch. Open to Full Stack, Back-end or Junior PHP roles; full-time (CLT) or freelance; remote, hybrid or on-site in Greater Vitória.",
   "url": "https://alexandresouzadev.github.io/portfolio/",
   "image": "https://alexandresouzadev.github.io/portfolio/assets/img/alexandre.jpg",
   "email": "alexandresouzamoreiradev@gmail.com",
@@ -40,6 +40,8 @@
     "Eloquent ORM",
     "Node.js",
     "Express",
+    "Sequelize",
+    "Supertest",
     "REST APIs",
     "MVC",
     "AJAX",
@@ -156,9 +158,9 @@
 <script>document.documentElement.classList.add('js');setTimeout(function(){var r=document.documentElement;if(!r.classList.contains('ready'))r.classList.remove('js')},3500)</script>
 <link rel="icon" href="assets/img/favicon.svg" type="image/svg+xml">
 <!-- ?v= força o navegador a baixar a versão nova após cada atualização: aumente o número ao mudar o CSS/JS -->
-<link rel="stylesheet" href="assets/css/style.css?v=10">
-<script src="assets/js/i18n.js?v=10" defer></script>
-<script src="assets/js/main.js?v=10" defer></script>
+<link rel="stylesheet" href="assets/css/style.css?v=11">
+<script src="assets/js/i18n.js?v=11" defer></script>
+<script src="assets/js/main.js?v=11" defer></script>
 </head>
 <body>
 
@@ -264,7 +266,7 @@
     <hr class="sep">
 
     <div class="stack" data-stagger>
-      <div class="sk" data-rv><h4>Back-end</h4><ul class="chips"><li>PHP</li><li>Laravel</li><li>Eloquent ORM</li><li>Node.js</li><li>Express</li><li>APIs REST</li><li>MVC</li><li>AJAX</li></ul></div>
+      <div class="sk" data-rv><h4>Back-end</h4><ul class="chips"><li>PHP</li><li>Laravel</li><li>Eloquent ORM</li><li>Node.js</li><li>Express</li><li>Sequelize</li><li>APIs REST</li><li>MVC</li><li>AJAX</li></ul></div>
       <div class="sk" data-rv><h4>Front-end</h4><ul class="chips"><li>JavaScript ES6+</li><li>TypeScript</li><li>React</li><li>Vite</li><li>HTML5</li><li>CSS3</li><li>Bootstrap 5</li><li>Tailwind CSS</li><li>Sass</li><li>GSAP</li><li>Inertia</li><li data-i18n="chip.resp">Responsivo</li><li data-i18n="chip.anim">Animações CSS</li></ul></div>
       <div class="sk" data-rv><h4 data-i18n="stack.db">Banco de dados</h4><ul class="chips"><li>MySQL</li><li>SQL</li><li data-i18n="chip.model">Modelagem</li><li>CRUD</li></ul></div>
       <div class="sk" data-rv><h4 data-i18n="stack.tools">Ferramentas</h4><ul class="chips"><li>Git</li><li>GitHub</li><li>GitHub Actions (CI)</li><li>Docker</li><li>AWS S3</li><li>Vitest</li><li>PHPUnit</li><li>GitHub Pages</li><li>Laragon</li><li data-i18n="chip.oracle">Gestão de tarefas (Oracle)</li></ul></div>
@@ -386,6 +388,14 @@
         <a class="alt-link" href="https://github.com/AlexandreSouzaDev/SainTCor" target="_blank" rel="noopener" data-i18n="p.code">Ver código</a>
         <span class="mark" aria-hidden="true">COR</span>
       </article>
+      <article class="pc" data-rv data-tags="js react node">
+        <div class="pc-top"><span class="cat">React · Node.js · Express</span><span class="arc"><svg class="i"><use href="#i-out"/></svg></span></div>
+        <h3><a href="https://alexandresouzadev.github.io/Teste-full-stack-com-react/" target="_blank" rel="noopener" data-i18n="p2.h">Carteira — Gestão de clientes</a></h3>
+        <p data-i18n="p2.p">Gerenciador de clientes full stack, refeito do zero em 2026 a partir de um teste técnico de 2024: cadastro, busca e filtro por status, CPF e telefone validados na tela e na API e bloqueio de CPF ou e-mail repetido. API em Express 5 com Sequelize e MySQL, testada com Supertest e CI no GitHub Actions.</p>
+        <div class="tags"><span>React 19</span><span>Node.js</span><span>Express 5</span><span>Sequelize</span><span>MySQL</span><span>Supertest</span></div>
+        <a class="alt-link" href="https://github.com/AlexandreSouzaDev/Teste-full-stack-com-react" target="_blank" rel="noopener" data-i18n="p.code">Ver código</a>
+        <span class="mark" aria-hidden="true">API</span>
+      </article>
       <article class="pc" data-rv data-tags="js react ts">
         <div class="pc-top"><span class="cat">React · TypeScript</span><span class="arc"><svg class="i"><use href="#i-out"/></svg></span></div>
         <h3><a href="https://alexandresouzadev.github.io/nubank-ui-study/" target="_blank" rel="noopener" data-i18n="p3.h">Fintech UI com React e TypeScript</a></h3>
@@ -393,13 +403,6 @@
         <div class="tags"><span>React 19</span><span>TypeScript</span><span>Vite</span><span>Vitest</span><span>GitHub Actions</span></div>
         <a class="alt-link" href="https://github.com/AlexandreSouzaDev/nubank-ui-study" target="_blank" rel="noopener" data-i18n="p.code">Ver código</a>
         <span class="mark" aria-hidden="true">TS</span>
-      </article>
-      <article class="pc" data-rv data-tags="js react node">
-        <div class="pc-top"><span class="cat">React · Node.js · Express</span><span class="arc"><svg class="i"><use href="#i-out"/></svg></span></div>
-        <h3><a href="https://github.com/AlexandreSouzaDev/Teste-full-stack-com-react" target="_blank" rel="noopener" data-i18n="p2.h">Gestão de Clientes Full Stack</a></h3>
-        <p data-i18n="p2.p">Teste técnico para vaga Full Stack: front-end em React e Bootstrap 5 consumindo uma API REST em Node.js com Express e MySQL, com cadastro, listagem e edição de clientes e validação de CPF e telefone.</p>
-        <div class="tags"><span>React</span><span>Node.js</span><span>Express</span><span>MySQL</span><span>API REST</span></div>
-        <span class="mark" aria-hidden="true">API</span>
       </article>
       <article class="pc" data-rv data-tags="css js">
         <div class="pc-top"><span class="cat">HTML · CSS · JavaScript</span><span class="arc"><svg class="i"><use href="#i-out"/></svg></span></div>

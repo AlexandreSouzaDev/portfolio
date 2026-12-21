@@ -78,7 +78,7 @@ window.I18N = {
     'p8.h': 'Devs Sonhadores — Digital agency',
     'p8.p': 'Responsive landing page for a fictional digital marketing agency, in plain HTML, CSS and JavaScript: results dashboard with an animated SVG chart, devices drawn in CSS, a keyboard-friendly mobile menu and form validation.',
     'p4.h': 'Laravel CRUD', 'p4.p': 'Complete CRUD system following MVC, with routes, controllers and Eloquent ORM.',
-    'p5.h': 'Memory Game — Rick &amp; Morty', 'p5.p': 'Themed game in vanilla JavaScript, with shuffling, card flipping and pair matching, no frameworks.',
+    'p5.h': 'Memory Game — Rick &amp; Morty', 'p5.p': 'Memory game in plain JavaScript, rebuilt from scratch in 2026: three difficulty levels with pairs or triples, solo, timed and two-player modes on the same device, streak bonus scoring and a leaderboard saved in the browser. Sounds generated with the Web Audio API, fully keyboard playable, with the rules tested using node:test.',
     'p6.h': 'Landing Page — Spider-Man', 'p6.p': 'Themed, responsive landing page with CSS animations and keyframes. Published on GitHub Pages.',
 
     'certs.ghost': '530 hours', 'certs.title': 'Certifi<span>cates</span>',

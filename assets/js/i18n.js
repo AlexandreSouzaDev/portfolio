@@ -73,6 +73,8 @@ window.I18N = {
     'p3.code': 'View code', 'p.code': 'View code',
     'p7.h': 'Til — <span style="white-space:nowrap">Real-time</span> captions',
     'p7.p': 'Landing page for a fictional app that captions calls in real time. Scroll-driven animations with GSAP and Lenis, React 19 components with Bootstrap 5 through Sass, and a demo that transcribes the visitor’s voice with the Web Speech API.',
+    'p10.h': 'Janela Acesa — Real estate portal',
+    'p10.p': 'Fictional real estate portal for Vitória and Vila Velha: filters by neighborhood, price, bedrooms and parking in a list or on a map, shareable searches in the URL, favorites and side-by-side comparison, an SAC and Price mortgage simulator and dark mode. React 19 with React Router and Leaflet, with Vitest tests and ESLint on GitHub Actions.',
     'p9.h': 'SainTCor — Interior design event',
     'p9.p': 'Website for a fictional interior design event where the page is a room: visitors paint the wall and the whole site changes color, drag the armchair and turn on the light. Animations with GSAP (ScrollTrigger, Draggable and Flip), React 19 and Bootstrap 5 through Sass.',
     'p8.h': 'Devs Sonhadores — Digital agency',

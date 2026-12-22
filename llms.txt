@@ -1,0 +1,64 @@
+# Alexandre de Souza Moreira — Full Stack Developer (PHP/Laravel, React, Node.js)
+
+> Full stack developer based in Vitória, ES, Brazil, focused on back-end. 1 year and 3 months of professional experience with PHP/Laravel, 11 published projects with live demos and public code, 530 hours of certified courses. Open to Full Stack, Back-end or Junior PHP roles, full-time (CLT) or freelance, remote anywhere in Brazil, or hybrid/on-site in Greater Vitória.
+
+Portfolio: https://alexandresouzadev.github.io/portfolio/ (Portuguese; English at ?lang=en)
+Last updated: 2026-12-21
+
+## Contact
+
+- E-mail: alexandresouzamoreiradev@gmail.com
+- LinkedIn: https://www.linkedin.com/in/alexandresouzadev07
+- GitHub: https://github.com/AlexandreSouzaDev
+- Location: Vitória, ES, Brazil
+
+## Experience
+
+- **Software Engineering Intern — Digital2B** (Aug 2023 – Oct 2024, 1 year 3 months, remote, team based in Rio de Janeiro)
+  - Corrective and evolutionary maintenance of production PHP/Laravel systems following the MVC architecture.
+  - Tuned MySQL queries and structures to support new features.
+  - Built and fixed front-end features in JavaScript.
+  - Integrated REST APIs with AJAX, updating data without reloading the page.
+  - Kept the code standardized in MVC, easier for other developers to maintain.
+  - Organized priorities in Oracle (task management system), wrote documentation and delivered autonomously.
+
+## Education
+
+- Technology degree in Systems Analysis and Development — Estácio (Mar 2025 – Jul 2027, in progress)
+- Programming and English courses — Instituto Federal de Minas Gerais, IFMG (Jan – Feb 2025, 210 h)
+- Front-end and back-end with JavaScript — Instituto Federal do Espírito Santo, IFES (Sep 2022 – Jul 2023, 320 h)
+
+## Skills
+
+- Back-end: PHP, Laravel, Eloquent ORM, Inertia.js, Node.js, Express, Sequelize, REST APIs, MVC, AJAX
+- Front-end: JavaScript (ES6+), TypeScript, React, React Router, Vite, HTML5, CSS3, Bootstrap 5, Tailwind CSS, Sass, GSAP, Leaflet, accessibility (WCAG)
+- Databases: MySQL, SQLite, SQL, data modeling
+- Testing and tools: PHPUnit, Vitest, Testing Library, Supertest, Git, GitHub, GitHub Actions (CI), Docker, AWS S3, GitHub Pages
+- Languages: Portuguese (native), English (intermediate, B1, fluent technical reading), Spanish (basic)
+
+## Projects
+
+- **Cão-Panheiro** (PHP, Laravel, React, MySQL): dog-matching web app built from scratch, with pet profiles, vaccination records and match rules; being prepared for public launch. Private repository, code shown on request.
+- [Book Manager](https://alexandresouzadev.github.io/gerenciador-de-livros/) — code: https://github.com/AlexandreSouzaDev/gerenciador-de-livros (Laravel 13, React 19, Inertia, TypeScript, Tailwind CSS, PHPUnit): book catalog for independent publishers rebuilt in 2026 from a 2024 technical test; collection and Google Books search, ISBN lookup, publisher dashboard, dark mode; PHPUnit and Vitest tests with GitHub Actions CI.
+- [Til](https://alexandresouzadev.github.io/Til/) — code: https://github.com/AlexandreSouzaDev/Til (React 19, Bootstrap 5, Sass, GSAP): landing page for a fictional real-time call captions app, with scroll-driven animations and a Web Speech API transcription demo.
+- [SainTCor](https://alexandresouzadev.github.io/SainTCor/) — code: https://github.com/AlexandreSouzaDev/SainTCor (React 19, Bootstrap 5, Sass, GSAP): interactive interior design event site where visitors repaint the wall, drag the armchair and turn on the light.
+- [Janela Acesa](https://alexandresouzadev.github.io/Site-Responsivo/) — code: https://github.com/AlexandreSouzaDev/Site-Responsivo (React 19, React Router, Leaflet, Bootstrap 5, Vitest): fictional real estate portal for Vitória and Vila Velha with list and map search, shareable filters, favorites, comparison and an SAC/Price mortgage simulator.
+- [Carteira](https://alexandresouzadev.github.io/Teste-full-stack-com-react/) — code: https://github.com/AlexandreSouzaDev/Teste-full-stack-com-react (React 19, Node.js, Express 5, Sequelize, MySQL, Supertest): full stack customer manager rebuilt in 2026 from a 2024 technical test; CPF and phone validation on screen and in the API, duplicate checks, status filters, CI on GitHub Actions.
+- [Fintech UI](https://alexandresouzadev.github.io/nubank-ui-study/) — code: https://github.com/AlexandreSouzaDev/nubank-ui-study (React 19, TypeScript, Vite, Vitest): digital bank interface study with CPF masking and validation and a compound interest simulator; component tests and GitHub Actions CI.
+- [Devs Sonhadores](https://alexandresouzadev.github.io/Site-Responsivo-DevsSonhadores/) — code: https://github.com/AlexandreSouzaDev/Site-Responsivo-DevsSonhadores (HTML5, CSS3, JavaScript, SVG): responsive landing page for a fictional digital agency with an animated SVG chart and a keyboard-friendly mobile menu.
+- [Customer Dashboard](https://alexandresouzadev.github.io/test-fullstack/) — code: https://github.com/AlexandreSouzaDev/test-fullstack (React 19, Node.js, Express 5, SQLite, Vitest, axe-core, Supertest): full stack technical challenge delivered through a pull request; list, create and edit customers with CPF and phone validation; tests run on GitHub Actions before every deploy.
+- [Rick and Morty memory game](https://alexandresouzadev.github.io/Jogo-da-memoria-Rick-and-Mory/) — code: https://github.com/AlexandreSouzaDev/Jogo-da-memoria-Rick-and-Mory (JavaScript, Web Audio API, node:test): three difficulty levels, solo, timed and two-player modes, browser leaderboard, keyboard play.
+- [Spider-Man landing page](https://alexandresouzadev.github.io/LandingPageHomemAranha/) — code: https://github.com/AlexandreSouzaDev/LandingPageHomemAranha (HTML5, CSS3): themed responsive landing page with CSS keyframe animations.
+
+## Certificates (530 h)
+
+- Back-end: Programming with JavaScript and Node.js — IFES, 160 h, Feb – Jul 2023 (record 5cb5731569)
+- Front-end: Basic Web Application Programming — IFES, 160 h, Sep 2022 – Feb 2023 (record 66cc35a033)
+- Advanced Web Programming (Full Stack) — IFMG, 40 h, Feb 2025
+- Advanced JavaScript — IFMG, 40 h, Jan – Feb 2025
+- Basic JavaScript — IFMG, 40 h, Feb 2025
+- English, basic level — IFMG, 90 h, Feb 2025
+
+## Resumo em português
+
+Alexandre de Souza Moreira, desenvolvedor full stack em Vitória – ES, com foco em back-end. 1 ano e 3 meses de experiência profissional como estagiário de Engenharia de Software na Digital2B (ago/2023 – out/2024, remoto), com PHP, Laravel, MySQL, JavaScript e APIs REST. Cursa Análise e Desenvolvimento de Sistemas na Estácio (mar/2025 – jul/2027). 11 projetos publicados com demo e código, 530 h de cursos certificados pelo IFES e pelo IFMG. Busca vagas Full Stack, Back-end ou PHP Júnior, CLT ou freelance, remoto em todo o Brasil ou híbrido e presencial na Grande Vitória.

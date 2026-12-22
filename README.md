@@ -21,7 +21,7 @@ assets/
 
 - **Textos:** estão no `index.html`. Se mudar um texto que tem `data-i18n="chave"`, mude também a tradução com a mesma chave em `assets/js/i18n.js`.
 - **Projetos:** cada projeto é um `<li class="card">` dentro de `#grid`. O `data-tags` define em quais filtros ele aparece (`php`, `react`, `node`, `js`, `css`).
-- **Capas:** ficam em `assets/img/projetos/`, em dois tamanhos (`-640.webp` e `-960.webp`), na proporção 16:10. Para trocar a prévia desenhada da Fintech UI ou do Painel de Clientes, coloque o print com esse nome e troque o bloco `<div class="ph">` por um `<img>` igual ao dos outros cards.
+- **Capas:** ficam em `assets/img/projetos/`, em dois tamanhos (`-640.webp` e `-960.webp`), na proporção 16:10.
 - **Leitura por IA:** o resumo do perfil está em três lugares — o próprio HTML, o JSON-LD no `<head>` e o `llms.txt`. Quando mudar experiência, projetos ou contato, atualize os três.
 - **Telefone e currículo em PDF:** preencha `CONFIG` no começo do `assets/js/main.js`.
 

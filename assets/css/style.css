@@ -315,10 +315,10 @@ b, strong { font-weight: 700; }
 .filters button[aria-pressed="true"] { background: var(--tinta); color: var(--creme); border-color: var(--tinta); }
 .work .tags li { border-color: var(--linha-tinta); }
 
-.card-feat { grid-column: span 2; }
+.card-feat { grid-column: span 2; grid-row: span 2; }
 .feat {
   height: 100%;
-  display: grid; grid-template-columns: minmax(0, 5fr) minmax(0, 6fr); overflow: hidden;
+  display: grid; grid-template-columns: 1fr; grid-template-rows: minmax(300px, 1fr) auto; overflow: hidden;
   border-radius: var(--r-card); background: var(--tinta); color: var(--creme);
 }
 .feat-art {
@@ -362,25 +362,6 @@ b, strong { font-weight: 700; }
 .card-links .btn-line { --fg: var(--tinta); --bd: var(--linha-tinta); }
 .card-links .btn-line:hover { --bd: var(--tinta); }
 .grid-empty { margin-top: 1rem; color: var(--grafite); }
-
-/* prévias desenhadas para projetos ainda sem print */
-.ph { position: absolute; inset: 0; display: grid; grid-template-rows: auto 1fr; padding: 9% 9% 0; }
-.ph-bar { display: flex; gap: 5px; padding: 9px 10px; border-radius: 10px 10px 0 0; background: rgba(255, 255, 255, .9); }
-.ph-bar i { width: 8px; height: 8px; border-radius: 50%; background: rgba(0, 0, 0, .18); }
-.ph-body {
-  display: grid; grid-template-columns: repeat(3, 1fr); grid-template-rows: auto auto 1fr; gap: 8px; padding: 12px;
-  background: #fff; transition: transform .7s var(--ease);
-}
-.card article:hover .ph-body { transform: translateY(-4px); }
-.ph-body b { height: 9px; border-radius: 99px; background: var(--c1); grid-column: span 3; }
-.ph-body b:nth-child(1) { width: 58%; height: 14px; }
-.ph-body b:nth-child(2) { width: 82%; opacity: .35; }
-.ph-body b:nth-child(3) { width: 40%; opacity: .2; }
-.ph-body span { border-radius: 8px; background: var(--c2); min-height: 44px; }
-.ph-fintech { --c1: #6b2fd6; --c2: #efe7fd; background: linear-gradient(140deg, #8a4bf2, #5a1fc2); }
-.ph-fintech .ph-body span:first-of-type { background: #6b2fd6; }
-.ph-painel { --c1: #1f4fc9; --c2: #e8eefc; background: linear-gradient(140deg, #3d6cf0, #1838a6); }
-.ph-painel .ph-body span { min-height: 22px; grid-column: span 3; border-radius: 6px; }
 
 /* 9. Certificados ======================================================== */
 .certs-head { display: grid; grid-template-columns: auto minmax(0, 46ch); align-items: end; justify-content: space-between; gap: 1.5rem 3rem; }
@@ -477,6 +458,8 @@ a.cl:hover, button.cl:hover { background: rgba(252, 239, 232, .13); }
 /* 12. Telas menores ====================================================== */
 @media (max-width: 1100px) {
   .grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  .card-feat { grid-column: auto; grid-row: auto; }
+  .feat-art { min-height: 220px; }
   .stack-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
   .cert-list { grid-template-columns: repeat(2, minmax(0, 1fr)); }
   .menu a { padding-inline: .6rem; }

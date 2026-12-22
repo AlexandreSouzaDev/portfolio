@@ -25,14 +25,14 @@
 <link rel="icon" href="assets/img/favicon.svg" type="image/svg+xml">
 <link rel="preload" href="assets/fonts/archivo-black.woff" as="font" type="font/woff" crossorigin>
 <link rel="preload" href="assets/fonts/dm-sans.woff" as="font" type="font/woff" crossorigin>
-<link rel="stylesheet" href="assets/css/style.css?v=22">
+<link rel="stylesheet" href="assets/css/style.css?v=23">
 <script>
   document.documentElement.classList.add('js');
   /* se o main.js não carregar, o conteúdo aparece mesmo assim */
   setTimeout(function () { if (!document.documentElement.classList.contains('ok')) document.documentElement.classList.add('sem-anim'); }, 3000);
 </script>
-<script src="assets/js/i18n.js?v=22" defer></script>
-<script src="assets/js/main.js?v=22" defer></script>
+<script src="assets/js/i18n.js?v=23" defer></script>
+<script src="assets/js/main.js?v=23" defer></script>
 <!-- Dados estruturados (schema.org) em inglês: perfil, experiência, formação e projetos, para buscadores, ATS e IAs.
      O mesmo resumo em texto está no llms.txt. Mantenha os três iguais ao conteúdo do site. -->
 <script type="application/ld+json">
@@ -489,7 +489,9 @@
 <symbol id="i-paw" viewBox="0 0 24 24"><g fill="currentColor"><ellipse cx="12" cy="16" rx="5" ry="4.2"/><circle cx="5.5" cy="10.5" r="2.1"/><circle cx="9.5" cy="6.3" r="2.1"/><circle cx="14.5" cy="6.3" r="2.1"/><circle cx="18.5" cy="10.5" r="2.1"/></g></symbol>
 <symbol id="i-down" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3v12M6.5 10.5 12 16l5.5-5.5M4 21h16"/></symbol>
 <symbol id="i-right" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 6l6 6-6 6"/></symbol>
-<symbol id="i-code" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="m8 8-4 4 4 4M16 8l4 4-4 4M13.5 5l-3 14"/></symbol>
+<symbol id="i-code" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="m8 8-4 4 4 4M16 8l4 4-4 4M13.5 5l-3 14"/></symbol><symbol id="i-cp" viewBox="0 0 100 82"><g fill="#fff"><ellipse cx="25" cy="36" rx="6.6" ry="8.4" transform="rotate(-22 25 36)"/><ellipse cx="41" cy="22.5" rx="6.4" ry="8.8" transform="rotate(-8 41 22.5)"/><ellipse cx="78.5" cy="36" rx="6.6" ry="8.4" transform="rotate(22 78.5 36)"/><path d="M52 47C49 41 41.5 39.5 37 42.3 31.5 45.8 31.6 54 36 59.4 40 64.4 46.6 69.8 52 74.6 57.4 69.8 64 64.4 68 59.4 72.4 54 72.5 45.8 67 42.3 62.5 39.5 55 41 52 47Z"/></g><ellipse cx="62.5" cy="24.5" rx="10" ry="3.2" transform="rotate(4 62.5 24.5)" fill="none" stroke="#f5b301" stroke-width="1.9"/><ellipse cx="63" cy="21.7" rx="6.5" ry="8.6" transform="rotate(8 63 21.7)" fill="#fff"/><path d="M52.5 24.5A10 3.2 0 0 0 72.5 24.5" transform="rotate(4 62.5 24.5)" fill="none" stroke="#f5b301" stroke-width="1.9" stroke-linecap="round"/></symbol>
+<symbol id="i-pegada" viewBox="20 12 66 66"><g fill="currentColor"><ellipse cx="25" cy="36" rx="6.6" ry="8.4" transform="rotate(-22 25 36)"/><ellipse cx="41" cy="22.5" rx="6.4" ry="8.8" transform="rotate(-8 41 22.5)"/><ellipse cx="63" cy="21.7" rx="6.5" ry="8.6" transform="rotate(8 63 21.7)"/><ellipse cx="78.5" cy="36" rx="6.6" ry="8.4" transform="rotate(22 78.5 36)"/><path d="M52 47C49 41 41.5 39.5 37 42.3 31.5 45.8 31.6 54 36 59.4 40 64.4 46.6 69.8 52 74.6 57.4 69.8 64 64.4 68 59.4 72.4 54 72.5 45.8 67 42.3 62.5 39.5 55 41 52 47Z"/></g></symbol>
+
 </defs></svg>
 
 <header class="top" id="top">
@@ -658,11 +660,8 @@
         <li class="card-feat" data-tags="php react">
           <article class="feat" aria-labelledby="feat-t">
             <div class="feat-art" aria-hidden="true">
-              <svg class="feat-paw" viewBox="0 0 24 24"><use href="#i-paw"/></svg>
-              <span class="feat-ring"></span>
-              <svg class="feat-trail" style="--x:10%;--y:72%;--r:-18deg;--d:.1s" viewBox="0 0 24 24"><use href="#i-paw"/></svg>
-              <svg class="feat-trail" style="--x:22%;--y:60%;--r:-8deg;--d:.5s" viewBox="0 0 24 24"><use href="#i-paw"/></svg>
-              <svg class="feat-trail" style="--x:15%;--y:44%;--r:-22deg;--d:.9s" viewBox="0 0 24 24"><use href="#i-paw"/></svg>
+              <div class="trail"><svg style="--x:-5.3%;--y:92.8%;--r:60deg;--t:0.00s"><use href="#i-pegada"/></svg><svg style="--x:7.1%;--y:93.5%;--r:60deg;--t:0.42s"><use href="#i-pegada"/></svg><svg style="--x:14.3%;--y:81.6%;--r:60deg;--t:0.84s"><use href="#i-pegada"/></svg><svg style="--x:26.7%;--y:82.2%;--r:60deg;--t:1.26s"><use href="#i-pegada"/></svg><svg style="--x:34.0%;--y:70.3%;--r:60deg;--t:1.68s"><use href="#i-pegada"/></svg><svg style="--x:46.4%;--y:71.0%;--r:60deg;--t:2.10s"><use href="#i-pegada"/></svg><svg style="--x:53.6%;--y:59.0%;--r:60deg;--t:2.52s"><use href="#i-pegada"/></svg><svg style="--x:66.0%;--y:59.7%;--r:60deg;--t:2.94s"><use href="#i-pegada"/></svg><svg style="--x:73.3%;--y:47.8%;--r:60deg;--t:3.36s"><use href="#i-pegada"/></svg><svg style="--x:85.7%;--y:48.4%;--r:60deg;--t:3.78s"><use href="#i-pegada"/></svg><svg style="--x:92.9%;--y:36.5%;--r:60deg;--t:4.20s"><use href="#i-pegada"/></svg><svg style="--x:105.3%;--y:37.2%;--r:60deg;--t:4.62s"><use href="#i-pegada"/></svg><svg style="--x:102.7%;--y:73.1%;--r:-59deg;--t:4.20s"><use href="#i-pegada"/></svg><svg style="--x:95.5%;--y:61.1%;--r:-59deg;--t:4.62s"><use href="#i-pegada"/></svg><svg style="--x:83.0%;--y:61.5%;--r:-59deg;--t:5.04s"><use href="#i-pegada"/></svg><svg style="--x:75.9%;--y:49.4%;--r:-59deg;--t:5.46s"><use href="#i-pegada"/></svg><svg style="--x:63.4%;--y:49.9%;--r:-59deg;--t:5.88s"><use href="#i-pegada"/></svg><svg style="--x:56.2%;--y:37.8%;--r:-59deg;--t:6.30s"><use href="#i-pegada"/></svg><svg style="--x:43.8%;--y:38.2%;--r:-59deg;--t:6.72s"><use href="#i-pegada"/></svg><svg style="--x:36.6%;--y:26.1%;--r:-59deg;--t:7.14s"><use href="#i-pegada"/></svg><svg style="--x:24.1%;--y:26.6%;--r:-59deg;--t:7.56s"><use href="#i-pegada"/></svg><svg style="--x:17.0%;--y:14.5%;--r:-59deg;--t:7.98s"><use href="#i-pegada"/></svg><svg style="--x:4.5%;--y:14.9%;--r:-59deg;--t:8.40s"><use href="#i-pegada"/></svg><svg style="--x:-2.7%;--y:2.9%;--r:-59deg;--t:8.82s"><use href="#i-pegada"/></svg></div>
+              <svg class="feat-logo" viewBox="0 0 100 82"><use href="#i-cp"/></svg>
             </div>
             <div class="feat-body">
               <p class="feat-tag" data-i18n="feat.tag">Projeto autoral, em preparação para lançamento</p>

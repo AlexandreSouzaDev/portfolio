@@ -14,7 +14,7 @@ window.I18N = {
     'nav.about': 'About', 'nav.path': 'Journey', 'nav.work': 'Projects', 'nav.certs': 'Certificates', 'nav.contact': 'Contact',
     'nav.cta': 'Get in touch', 'nav.open': 'Open menu',
 
-    'hero.intro': 'Full stack developer based in <b>Vitória, Brazil</b>. I build back-ends with <b>PHP and Laravel</b> and interfaces with <b>React, TypeScript and Node.js</b>, from the database to the screen.',
+    'hero.intro': 'Developer based in <b>Vitória, Brazil</b>, ready to work as <b>full stack, front-end or back-end</b>. I build interfaces with <b>React, TypeScript and JavaScript</b> and APIs with <b>PHP, Laravel and Node.js</b>, from the database to the screen.',
     'hero.f1': '<b>1 year 3 months</b> of Laravel experience',
     'hero.f2': '<b>Available</b> for full-time or freelance work',
     'hero.h1': 'Alexandre de Souza Moreira, full stack developer',
@@ -24,10 +24,10 @@ window.I18N = {
     'stat.3': 'projects with demo and code', 'stat.4': 'IFES and IFMG certificates',
 
     'about.title': 'About me',
-    'about.lead': 'I’m a full stack developer focused on back-end, with 1 year and 3 months of professional experience in PHP/Laravel web systems.',
+    'about.lead': 'I’m a full stack developer who works on both front-end and back-end, with 1 year and 3 months of professional experience in PHP/Laravel web systems.',
     'about.p': 'I build RESTful APIs with Laravel and Node.js (Express) and interfaces with React, TypeScript, HTML5 and CSS3, following MVC, clean code and automated tests. I’m studying Systems Analysis and Development at Estácio and building Cão-Panheiro, a dog-matching app.',
     'info.name': 'Name', 'info.city': 'City', 'info.city.v': 'Vitória, ES, Brazil',
-    'info.seek': 'Looking for', 'info.seek.v': 'Full Stack, Back-end or Junior PHP roles',
+    'info.seek': 'Looking for', 'info.seek.v': 'Full Stack, Front-end or Back-end roles',
     'info.mode': 'Work mode', 'info.mode.v': 'Full-time or freelance; remote anywhere in Brazil, or hybrid and on-site in Greater Vitória',
     'info.lang': 'Languages', 'info.lang.v': 'Portuguese (native), intermediate English (B1) with fluent technical reading, basic Spanish',
     'info.phone': 'Phone',

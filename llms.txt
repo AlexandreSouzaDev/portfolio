@@ -1,9 +1,9 @@
-# Alexandre de Souza Moreira — Full Stack Developer (PHP/Laravel, React, Node.js)
+# Alexandre de Souza Moreira — Full Stack, Front-end and Back-end Developer (React, TypeScript, PHP/Laravel, Node.js)
 
-> Full stack developer based in Vitória, ES, Brazil, focused on back-end. 1 year and 3 months of professional experience with PHP/Laravel, 12 published projects with live demos and public code, 530 hours of certified courses. Open to Full Stack, Back-end or Junior PHP roles, full-time (CLT) or freelance, remote anywhere in Brazil, or hybrid/on-site in Greater Vitória.
+> Developer based in Vitória, ES, Brazil, who works as full stack, front-end or back-end. 1 year and 3 months of professional experience with PHP/Laravel, 12 published projects with live demos and public code, 530 hours of certified courses. Open to Full Stack, Front-end or Back-end roles, full-time (CLT) or freelance, remote anywhere in Brazil, or hybrid/on-site in Greater Vitória.
 
 Portfolio: https://alexandresouzadev.github.io/portfolio/ (Portuguese; English at ?lang=en)
-Last updated: 2026-12-23
+Last updated: 2026-12-27
 
 ## Contact
 
@@ -62,4 +62,4 @@ Last updated: 2026-12-23
 
 ## Resumo em português
 
-Alexandre de Souza Moreira, desenvolvedor full stack em Vitória – ES, com foco em back-end. 1 ano e 3 meses de experiência profissional como estagiário de Engenharia de Software na Digital2B (ago/2023 – out/2024, remoto), com PHP, Laravel, MySQL, JavaScript e APIs REST. Cursa Análise e Desenvolvimento de Sistemas na Estácio (mar/2025 – jul/2027). 12 projetos publicados com demo e código, 530 h de cursos certificados pelo IFES e pelo IFMG. Busca vagas Full Stack, Back-end ou PHP Júnior, CLT ou freelance, remoto em todo o Brasil ou híbrido e presencial na Grande Vitória.
+Alexandre de Souza Moreira, desenvolvedor em Vitória – ES que atua como full stack, front-end ou back-end. 1 ano e 3 meses de experiência profissional como estagiário de Engenharia de Software na Digital2B (ago/2023 – out/2024, remoto), com PHP, Laravel, MySQL, JavaScript e APIs REST. Cursa Análise e Desenvolvimento de Sistemas na Estácio (mar/2025 – jul/2027). 12 projetos publicados com demo e código, 530 h de cursos certificados pelo IFES e pelo IFMG. Busca vagas Full Stack, Front-end ou Back-end, CLT ou freelance, remoto em todo o Brasil ou híbrido e presencial na Grande Vitória.

@@ -112,6 +112,7 @@ fbtns.forEach(b => b.addEventListener('click', () => {
   const f = b.dataset.f;
   vt(() => {
     fbtns.forEach(x => x.setAttribute('aria-pressed', x === b));
+    $('#grid').classList.toggle('filtrado', f !== 'all');
     let n = 0;
     cards.forEach(c => {
       const show = f === 'all' || c.dataset.tags.split(' ').includes(f);

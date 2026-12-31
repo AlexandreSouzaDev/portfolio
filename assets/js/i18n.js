@@ -21,7 +21,7 @@ window.I18N = {
     'hero.work': 'View projects', 'hero.talk': 'Get in touch', 'hero.card.s': 'Latest project',
 
     'stat.1': 'months of professional experience', 'stat.2': 'of certified programming courses',
-    'stat.3': 'projects with demo and code', 'stat.4': 'IFES and IFMG certificates',
+    'stat.3': 'portfolio projects', 'stat.4': 'IFES and IFMG certificates',
 
     'about.title': 'About me',
     'about.lead': 'I’m a full stack developer who works on both front-end and back-end, with 1 year and 3 months of professional experience in PHP/Laravel web systems.',
@@ -50,7 +50,7 @@ window.I18N = {
     'edu3.h': 'Front-end and back-end with JavaScript at IFES', 'edu3.meta': 'Web application programming and back-end with JavaScript and Node.js, 160 h each',
 
     'work.title': 'Projects',
-    'work.p': '12 projects, from Laravel back-ends to React interfaces. The cover and the “View site” button open the live project; the code is on GitHub.',
+    'work.p': '14 projects, from Laravel back-ends to React interfaces. The cover and the “View site” button open the live project; most of the code is on GitHub.',
     'work.empty': 'No projects with this technology.',
     'filter.all': 'All', 'filter.php': 'PHP and Laravel', 'filter.css': 'HTML and CSS',
     'feat.tag': 'Personal project, getting ready for launch',
@@ -66,6 +66,10 @@ window.I18N = {
     'p7.p': 'Landing page for a fictional app that captions calls in real time. Scroll-driven animations with GSAP and Lenis, React 19 components with Bootstrap 5 through Sass, and a demo that transcribes the visitor’s voice with the Web Speech API.',
     'p9.c': 'React, Bootstrap 5 and GSAP', 'p9.h': 'SainTCor, interior design event',
     'p9.p': 'Website for a fictional interior design event where the page is a room: visitors paint the wall and the whole site changes color, drag the armchair and turn on the light. Animations with GSAP (ScrollTrigger, Draggable and Flip), React 19 and Bootstrap 5 through Sass.',
+    'p12.c': 'React, Vite and Supabase', 'p12.h': 'Jr do Corte, barbershop',
+    'p12.p': 'Barbershop website with booked appointments: customers pick the service, day and time on their phone and the order ticket arrives ready on the barber’s WhatsApp. Owner dashboard with revenue and charts built with plain HTML and CSS, a PostgreSQL database on Supabase with login and row-level security (RLS) ready in the code, and 3D images of the storefront and products generated in Blender with Python. Tested with Vitest and PGlite.',
+    'p13.c': 'React, Three.js and Supabase', 'p13.h': 'Lava Jato do Nem, website in three plans',
+    'p13.p': 'Website made for a car wash and detailing shop, offered in three plans that Vite builds from a single codebase. Customers build their quote by picking services and send the order through WhatsApp; in the higher plans it arrives with the total, car, day and time. In Deluxe, the car appears in 3D with Three.js and changes with each service, bookings are capped at 5 cars a day and the owner tracks revenue in a dashboard with login (Supabase, PostgreSQL and RLS). 3D models made in Blender with Python and 30 automated tests.',
     'p10.c': 'React, Bootstrap 5 and Leaflet', 'p10.h': 'Janela Acesa, real estate portal',
     'p10.p': 'Fictional real estate portal for Vitória and Vila Velha: filters by neighborhood, price, bedrooms and parking in a list or on a map, shareable searches in the URL, favorites and side-by-side comparison, an SAC and Price mortgage simulator and dark mode. React 19 with React Router and Leaflet, with Vitest tests and ESLint on GitHub Actions.',
     'p11.c': 'React, Bootstrap 5 and Motion', 'p11.h': 'Avesso, UI and UX studio',
@@ -110,6 +114,8 @@ window.I18N = {
     'Página inicial do Gerenciador de Livros com a busca do catálogo': 'Book Manager home page with the catalog search',
     'Abertura da landing page do Til': 'Til landing page hero',
     'Abertura do SainTCor com parede vinho, poltrona amarela e luminária': 'SainTCor hero with a wine-colored wall, a yellow armchair and a pendant lamp',
+    'Página inicial do Jr do Corte com a fachada da barbearia em 3D': 'Jr do Corte home page with the 3D barbershop storefront',
+    'Página dos planos Essencial, Extra e Deluxe do site do Lava Jato do Nem': 'Essencial, Extra and Deluxe plans page of the Lava Jato do Nem website',
     'Página inicial do Janela Acesa com a busca de imóveis': 'Janela Acesa home page with the property search',
     'Painel da Carteira com a lista de clientes e os filtros por status': 'Carteira dashboard with the customer list and status filters',
     'Abertura do Avesso com a mesma tela dividida entre interface e experiência': 'Avesso hero with the same screen split between interface and experience',

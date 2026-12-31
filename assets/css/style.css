@@ -375,6 +375,21 @@ b, strong { font-weight: 700; }
 .card-links .btn-line { --fg: var(--tinta); --bd: var(--linha-tinta); }
 .card-links .btn-line:hover { --bd: var(--tinta); }
 .grid-empty { margin-top: 1rem; color: var(--grafite); }
+@media (min-width: 1101px) { /* card largo: capa panorâmica em cima, texto em duas colunas */
+  .grid:not(.filtrado) .card-wide { grid-column: span 2; }
+  .grid:not(.filtrado) .card-wide article {
+    display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1.3fr); column-gap: 1.2rem; align-content: start;
+    grid-template-areas: "cover cover" "cat desc" "title desc" "tags desc" "links desc"; grid-template-rows: auto auto auto auto 1fr;
+  }
+  .grid:not(.filtrado) .card-wide .cover { grid-area: cover; aspect-ratio: 12 / 5; }
+  .grid:not(.filtrado) .card-wide .cover img { object-position: center 66%; }
+  .grid:not(.filtrado) .card-wide .card-cat { grid-area: cat; }
+  .grid:not(.filtrado) .card-wide h3 { grid-area: title; }
+  .grid:not(.filtrado) .card-wide .card-desc { grid-area: desc; margin-top: .3rem; }
+  .grid:not(.filtrado) .card-wide .tags { grid-area: tags; }
+  .grid:not(.filtrado) .card-wide .card-links { grid-area: links; }
+}
+
 
 /* 9. Certificados ======================================================== */
 .certs-head { display: grid; grid-template-columns: auto minmax(0, 46ch); align-items: end; justify-content: space-between; gap: 1.5rem 3rem; }

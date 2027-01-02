@@ -3,7 +3,7 @@
 > Developer based in Vitória, ES, Brazil, who works as full stack, front-end or back-end. 1 year and 3 months of professional experience with PHP/Laravel, 14 portfolio projects, 13 with live demos and 11 with public code, 530 hours of certified courses. Open to Full Stack, Front-end or Back-end roles, full-time (CLT) or freelance, remote anywhere in Brazil, or hybrid/on-site in Greater Vitória.
 
 Portfolio: https://alexandresouzadev.github.io/portfolio/ (Portuguese; English at ?lang=en)
-Last updated: 2026-12-30
+Last updated: 2027-01-02
 
 ## Contact
 
@@ -39,7 +39,7 @@ Last updated: 2026-12-30
 ## Projects
 
 - **Cão-Panheiro** (PHP, Laravel, React, MySQL): dog-matching web app built from scratch, with pet profiles, vaccination records and match rules; being prepared for public launch. Private repository, code shown on request.
-- [Jr do Corte](https://jr-do-corte.netlify.app/) — live site, code not public (React 19, JavaScript, Vite, CSS3, Supabase, PostgreSQL, Vitest, PGlite): barbershop website with appointment booking from the phone and the order ticket sent to the barber's WhatsApp; owner dashboard with revenue and charts in plain HTML and CSS; PostgreSQL on Supabase with login and row-level security ready in the code; 3D storefront and product images made in Blender with Python.
+- [Guilhermindcort Barbershop](https://guilhermindcort.netlify.app/) — live site, code not public (React 19, JavaScript, Vite, CSS3, Supabase, PostgreSQL, Vitest, PGlite): barbershop website with appointment booking from the phone that blocks the full service length; monthly plans signed up through WhatsApp, a nine-service price list, products and opening hours; owner dashboard with revenue and charts in plain HTML and CSS; PostgreSQL on Supabase with login and row-level security ready in the code; 3D storefront and product images made in Blender with Python.
 - [Lava Jato do Nem](https://lavajatodonem-planos.netlify.app/) — live site, code not public (React 19, JavaScript, Three.js, Vite, Supabase, PostgreSQL): website made for a car wash and detailing shop, offered in three plans built from one codebase; service quotes sent through WhatsApp, a Three.js 3D car that changes with each service, bookings capped at 5 cars a day, owner revenue dashboard with Supabase Auth and row-level security; 3D models made in Blender with Python and 30 automated tests.
 - [Book Manager](https://alexandresouzadev.github.io/gerenciador-de-livros/) — code: https://github.com/AlexandreSouzaDev/gerenciador-de-livros (Laravel 13, React 19, Inertia, TypeScript, Tailwind CSS, PHPUnit): book catalog for independent publishers rebuilt in 2026 from a 2024 technical test; collection and Google Books search, ISBN lookup, publisher dashboard, dark mode; PHPUnit and Vitest tests with GitHub Actions CI.
 - [Til](https://alexandresouzadev.github.io/Til/) — code: https://github.com/AlexandreSouzaDev/Til (React 19, Bootstrap 5, Sass, GSAP): landing page for a fictional real-time call captions app, with scroll-driven animations and a Web Speech API transcription demo.

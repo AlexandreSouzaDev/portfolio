@@ -25,14 +25,14 @@
 <link rel="icon" href="assets/img/favicon.svg" type="image/svg+xml">
 <link rel="preload" href="assets/fonts/archivo-black.woff" as="font" type="font/woff" crossorigin>
 <link rel="preload" href="assets/fonts/dm-sans.woff" as="font" type="font/woff" crossorigin>
-<link rel="stylesheet" href="assets/css/style.css?v=29">
+<link rel="stylesheet" href="assets/css/style.css?v=30">
 <script>
   document.documentElement.classList.add('js');
   /* se o main.js não carregar, o conteúdo aparece mesmo assim */
   setTimeout(function () { if (!document.documentElement.classList.contains('ok')) document.documentElement.classList.add('sem-anim'); }, 3000);
 </script>
-<script src="assets/js/i18n.js?v=29" defer></script>
-<script src="assets/js/main.js?v=29" defer></script>
+<script src="assets/js/i18n.js?v=30" defer></script>
+<script src="assets/js/main.js?v=30" defer></script>
 <!-- Dados estruturados (schema.org) em inglês: perfil, experiência, formação e projetos, para buscadores, ATS e IAs.
      O mesmo resumo em texto está no llms.txt. Mantenha os três iguais ao conteúdo do site. -->
 <script type="application/ld+json">
@@ -48,7 +48,7 @@
     "pt-BR",
     "en"
    ],
-   "dateModified": "2026-12-30",
+   "dateModified": "2027-01-02",
    "mainEntity": {
     "@id": "#person"
    }
@@ -244,9 +244,9 @@
      "position": 2,
      "item": {
       "@type": "SoftwareSourceCode",
-      "name": "Jr do Corte, barbershop website",
-      "description": "Barbershop website with booked appointments: customers pick the service, day and time on their phone and the order ticket arrives ready on the barber's WhatsApp. Owner dashboard with revenue and charts in plain HTML and CSS, PostgreSQL on Supabase with login and row-level security ready in the code, 3D images made in Blender with Python, tested with Vitest and PGlite.",
-      "url": "https://jr-do-corte.netlify.app/",
+      "name": "Guilhermindcort Barbershop website",
+      "description": "Barbershop website with booked appointments: customers pick the service, day and time on their phone and the schedule blocks the full service length so no one is squeezed in. Monthly plans signed up through WhatsApp, a nine-service price list, products, opening hours with an open-now notice and an owner revenue dashboard with charts in plain HTML and CSS; PostgreSQL on Supabase with row-level security ready in the code, 3D images made in Blender with Python, tested with Vitest and PGlite.",
+      "url": "https://guilhermindcort.netlify.app/",
       "programmingLanguage": [
        "React 19",
        "JavaScript",
@@ -583,8 +583,8 @@
       </div>
 
       <a class="hero-card" href="#p12-t">
-        <img src="assets/img/projetos/jr-do-corte-640.webp" width="640" height="400" alt="" decoding="async">
-        <span><small data-i18n="hero.card.s">Projeto mais recente</small><b>Jr do Corte</b></span>
+        <img src="assets/img/projetos/guilhermindcort-640.webp" width="640" height="400" alt="" decoding="async">
+        <span><small data-i18n="hero.card.s">Projeto mais recente</small><b>Guilhermindcort</b></span>
         <svg class="i" aria-hidden="true"><use href="#i-out"/></svg>
       </a>
     </div>
@@ -722,15 +722,15 @@
         </li>
         <li class="card" data-tags="js react" style="view-transition-name: card-p12">
           <article aria-labelledby="p12-t">
-            <a class="cover" href="https://jr-do-corte.netlify.app/" target="_blank" rel="noopener" tabindex="-1" aria-hidden="true">
-              <img src="assets/img/projetos/jr-do-corte-640.webp" srcset="assets/img/projetos/jr-do-corte-640.webp 640w, assets/img/projetos/jr-do-corte-960.webp 960w" sizes="(min-width: 1180px) 360px, (min-width: 720px) 46vw, 92vw" width="960" height="600" loading="lazy" decoding="async" alt="Página inicial do Jr do Corte com a fachada da barbearia em 3D" data-i18n-attr="alt">
+            <a class="cover" href="https://guilhermindcort.netlify.app/" target="_blank" rel="noopener" tabindex="-1" aria-hidden="true">
+              <img src="assets/img/projetos/guilhermindcort-640.webp" srcset="assets/img/projetos/guilhermindcort-640.webp 640w, assets/img/projetos/guilhermindcort-960.webp 960w" sizes="(min-width: 1180px) 360px, (min-width: 720px) 46vw, 92vw" width="960" height="600" loading="lazy" decoding="async" alt="Página inicial da Barbearia Guilhermindcort com a fachada em 3D" data-i18n-attr="alt">
             </a>
             <p class="card-cat" data-i18n="p12.c">React, Vite e Supabase</p>
-            <h3 id="p12-t" data-i18n="p12.h">Jr do Corte, barbearia</h3>
-            <p class="card-desc" data-i18n="p12.p">Site de barbearia com hora marcada: o cliente escolhe o serviço, o dia e o horário pelo celular e a comanda chega pronta no WhatsApp do barbeiro. Painel do dono com faturamento e gráficos feitos só com HTML e CSS, banco PostgreSQL no Supabase com login e regras de acesso (RLS) pronto no código e imagens 3D da fachada e dos produtos geradas no Blender com Python. Testado com Vitest e PGlite.</p>
+            <h3 id="p12-t" data-i18n="p12.h">Barbearia Guilhermindcort</h3>
+            <p class="card-desc" data-i18n="p12.p">Site de barbearia com hora marcada: o cliente escolhe o serviço, o dia e o horário pelo celular, e a agenda reserva o tempo inteiro do serviço para ninguém ser encaixado no meio. Tem planos mensais assinados pelo WhatsApp, tabela com nove serviços, produtos, horário de funcionamento com aviso de aberto agora e painel do dono com faturamento e gráficos feitos só com HTML e CSS. Banco PostgreSQL no Supabase com RLS pronto no código, imagens 3D geradas no Blender com Python e testes com Vitest e PGlite.</p>
             <ul class="tags" aria-label="Tecnologias" data-i18n-attr="aria-label"><li>React 19</li><li>Vite</li><li>CSS3</li><li>Supabase</li><li>PostgreSQL</li><li>Vitest</li></ul>
             <div class="card-links">
-              <a class="btn btn-brasa btn-sm" href="https://jr-do-corte.netlify.app/" target="_blank" rel="noopener" aria-describedby="p12-t"><span data-i18n="p.site">Ver site</span><svg class="i" aria-hidden="true"><use href="#i-out"/></svg></a>
+              <a class="btn btn-brasa btn-sm" href="https://guilhermindcort.netlify.app/" target="_blank" rel="noopener" aria-describedby="p12-t"><span data-i18n="p.site">Ver site</span><svg class="i" aria-hidden="true"><use href="#i-out"/></svg></a>
             </div>
           </article>
         </li>
